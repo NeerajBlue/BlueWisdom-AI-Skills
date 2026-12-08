@@ -4,28 +4,41 @@ This repository contains a curated collection of AI skills, designed to act as s
 
 By maintaining these skills in a central repository, Blue Wisdom ensures consistency in brand voice, operational workflows, and strategic output regardless of the AI tool being used.
 
-## 🗂️ Skill Directory
+## Skill directory
 
-### Development & Technical
-- **`bw-app-development`**: Global guidelines for developing web apps, forms, and HTML email notifications. Enforces mobile-first design, brand colors, and AI-contextualized responses.
-- **`bw-assessment-architect`** *(Drafting)*: Generates OD workshop outlines, role-plays, and React code for digital interactive assessments based on client context.
-
-### Sales & Communication
-- **`bw-communications`**: Global guidelines for drafting Blue Wisdom communications (emails, proposals, WhatsApp messages) enforcing the BW tone and visual identity.
-- **`bw-client-proposal-crafter`**: An advanced sales engine that extracts requirements from client emails and formulates multi-option strategic proposals in print-ready HTML with methodologies and styling.
-
-### Content Creation
-- **`bw-ppt-creation`**: Generates high-end, premium PowerPoint slide decks leveraging the strict 6x6 rule, real-world storytelling, and McKinsey/BCG structural standards.
-- **`bw-content-development`**: Generates standardized, highly engaging long-form educational content (workbooks, case studies, assessments, etc.) infused with Blue Wisdom DNA.
-
-### Operations & HR
-- **`bw-hr-automation-bot`** *(Drafting)*: Manages Google Apps Scripts and Canva-style HTML email templates for automated, brand-aligned candidate responses.
-- **`bw-trainer-ops-coordinator`** *(Drafting)*: Automates the management of the outsourced trainer pool via the `Trainers_Master_Tracker.xlsx`.
-
-### Strategy & Research
-- **`bw-strategic-okr-manager`** *(Drafting)*: The "CEO Assistant" skill. Tracks the 3-year growth plan, generates weekly task lists, and conducts operational reviews.
-- **`bw-competitive-intelligence`** *(Drafting)*: Benchmarks offerings and UX features from global competitors (Korn Ferry, Gallup, McKinsey).
-- **`bw-digital-asset-organizer`** *(Drafting)*: A utility for categorizing, renaming, and structuring scattered files into standard folder hierarchies.
+- [`bw-app-development`](bw-app-development/SKILL.md)
+- [`bw-assessment-architect`](bw-assessment-architect/SKILL.md)
+- [`bw-auditor`](bw-auditor/SKILL.md)
+- [`bw-bd-sourcing-sm`](bw-bd-sourcing-sm/SKILL.md)
+- [`bw-client-proposal-crafter`](bw-client-proposal-crafter/SKILL.md)
+- [`bw-communications`](bw-communications/SKILL.md)
+- [`bw-competitive-intelligence`](bw-competitive-intelligence/SKILL.md)
+- [`bw-consistent-portrait-generator`](bw-consistent-portrait-generator/SKILL.md)
+- [`bw-content-development`](bw-content-development/SKILL.md)
+- [`bw-design-document-generator`](bw-design-document-generator/SKILL.md)
+- [`bw-digital-asset-organizer`](bw-digital-asset-organizer/SKILL.md)
+- [`bw-hr-automation-bot`](bw-hr-automation-bot/SKILL.md)
+- [`bw-invoice-generator`](bw-invoice-generator/SKILL.md)
+- [`bw-linkedin-master-system`](bw-linkedin-master-system/SKILL.md)
+- [`bw-od-proposal-creater`](bw-od-proposal-creater/SKILL.md)
+- [`bw-od-report-generator`](bw-od-report-generator/SKILL.md)
+- [`bw-pdf-generator`](bw-pdf-generator/SKILL.md)
+- [`bw-ppt-creation`](bw-ppt-creation/SKILL.md)
+- [`bw-ptr-generator`](bw-ptr-generator/SKILL.md)
+- [`bw-saas-analytics-engine`](bw-saas-analytics-engine/SKILL.md)
+- [`bw-saas-bd-automation`](bw-saas-bd-automation/SKILL.md)
+- [`bw-saas-coach-bot`](bw-saas-coach-bot/SKILL.md)
+- [`bw-saas-content-pipeline`](bw-saas-content-pipeline/SKILL.md)
+- [`bw-saas-culture-engine`](bw-saas-culture-engine/SKILL.md)
+- [`bw-saas-onboarding-agent`](bw-saas-onboarding-agent/SKILL.md)
+- [`bw-saas-pricing-advisor`](bw-saas-pricing-advisor/SKILL.md)
+- [`bw-saas-product-manager`](bw-saas-product-manager/SKILL.md)
+- [`bw-saas-subscription-manager`](bw-saas-subscription-manager/SKILL.md)
+- [`bw-saas-white-label-manager`](bw-saas-white-label-manager/SKILL.md)
+- [`bw-sourcing-skills`](bw-sourcing-skills/SKILL.md)
+- [`bw-strategic-okr-manager`](bw-strategic-okr-manager/SKILL.md)
+- [`bw-trainer-ops-coordinator`](bw-trainer-ops-coordinator/SKILL.md)
+- [`generate-neeraj-portrait`](generate-neeraj-portrait/SKILL.md)
 
 ## 🛠️ How to Use These Skills
 

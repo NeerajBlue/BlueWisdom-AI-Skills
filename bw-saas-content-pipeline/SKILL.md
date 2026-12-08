@@ -1,4 +1,4 @@
-﻿---
+---
 name: bw-saas-content-pipeline
 description: >-
   Converts existing Blue Wisdom workshop content, training materials, and IP into 

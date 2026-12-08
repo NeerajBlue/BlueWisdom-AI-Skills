@@ -1,4 +1,4 @@
-﻿---
+---
 name: bw-saas-coach-bot
 description: >-
   Powers the AI leadership coaching chatbot at the heart of the BW Lead™ SaaS platform. 

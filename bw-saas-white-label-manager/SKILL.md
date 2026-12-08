@@ -1,4 +1,4 @@
-﻿---
+---
 name: bw-saas-white-label-manager
 description: >-
   Manages white-label configurations for enterprise BW SaaS clients. Handles subdomain 
