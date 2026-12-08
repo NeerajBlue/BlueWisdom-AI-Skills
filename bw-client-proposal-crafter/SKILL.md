@@ -186,6 +186,14 @@ The proposal MUST be generated inside a ````html ```` code block and must be hig
   - Use highlight boxes (`border-left: 4px solid #003366; background: #f8f9fa`) to break down key client challenges.
   - Use clean tables with deep blue headers, white text, and rounded corners.
 
-### 4. Deployment Workflow (CRITICAL)
+### 4. Shareable landing pages
+
+- Use the three proposal parts as anchored sections for a mobile-first site. Apply the A4 rules only to the print layout. Use a prominent official cover image, both organizations’ logos, and a short engagement snapshot.
+- Make the learning design tangible with a color-coded process illustration and a clearly labeled illustrative case tied to the client’s work. Include direct links to relevant, verified third-party videos when they help the client evaluate the programme. Use official Blue Wisdom photography and artwork. Create exact teaching diagrams in HTML/CSS when no suitable official diagram exists.
+- Use the hosted site’s existing deployment workflow and retain its URL and audience for revisions. Verify the live deployment, media, mobile layout and print flow. Keep source-inquiry personal contacts and internal budget out of public HTML.
+- Look up topics, commercial rates and assets through connected Blue Wisdom sources if a Windows path cannot be accessed. Treat missing rates or certifier requirements as pending and do not substitute unrelated prices, logos or claims.
+- Scope confirmation applies to a new engagement or a substantive scope change. A visual revision of an existing proposal preserves its established scope and pending decisions.
+
+### 5. A4 document deployment
 - **Standardized Delivery:** Always save the generated HTML files locally in a dedicated folder along with an `index.html` landing page linking to the documents.
 - **Shareable Online Link:** You MUST immediately deploy the folder using `cmd /c npx vercel --prod --yes` to generate a live, shareable Vercel link for the client. Do not wait for the user to ask for deployment.
