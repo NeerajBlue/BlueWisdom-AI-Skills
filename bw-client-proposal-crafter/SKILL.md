@@ -107,9 +107,9 @@ The proposal MUST be generated inside a ````html ```` code block and must be hig
   - Body Text: Dark Gray (`#444444`)
 
 ### 2. Strict Image & Asset Rules (CRITICAL)
-- **NO AI GENERATED IMAGES:** You must NEVER use the `generate_image` tool to create experimental images for proposals. This wastes time and breaks brand consistency.
+- **Create fresh proposal imagery:** Generate a new contextual hero or supporting visual for each proposal. Prefer recognizable, approved references of Neeraj Bhardwaj and Nakshatra Bhardwaj as key consultants in a relevant setting. Use official Blue Wisdom branding, review likeness and cropping, and label illustrative scenes where they could be mistaken for actual client delivery.
 - **Inside Page Images (Global Rule):** Images placed on inside pages must be medium-sized (e.g., max-width 200px - 250px) and right-aligned, with the accompanying text flowing on the left side (using flexbox or float).
-- **Official Asset Directory:** You must ALWAYS copy and use images exclusively from the official Blue Wisdom asset repository:
+- **Official Asset Directory:** You must ALWAYS copy and source official logos, portraits, and reference assets from the Blue Wisdom asset repository:
   `C:\Users\neera\OneDrive\Desktop\BW CEO\03_Marketing_and_Sales\Blue_Wisdom_Website\images`
   *(e.g., use `hero_corporate.png`, `welcome_leaders.png`, `d4mr2.png`, `blue_wisdom_logo.png`, `consultant-neeraj.jpg`, etc.)*
 - Copy the required assets from this directory into your deployment folder before referencing them in the HTML.
@@ -180,7 +180,7 @@ The proposal MUST be generated inside a ````html ```` code block and must be hig
   - **Flexible Agenda Outlines (No Timelines):** Training agendas can be displayed in clean, side-by-side columns listing modules, subtopics, and experiential activities (e.g., Crucible panels, speech drills) without strict time/hour grids, focusing on outcomes rather than exact hours.
   - **Widescreen Image Alignment:** Widescreen corporate hero banners (like `hero_corporate.png` with a ~2.15/1 aspect ratio) must not be squashed or clipped awkwardly with hardcoded heights. Set the image container to `height: auto; aspect-ratio: 2.15 / 1;` and apply `object-fit: cover; object-position: center center;` to the image itself.
   - **Mandatory Pre-Deployment Audit:** Before presenting the proposal or deploying to Vercel, the agent MUST audit every page for vertical density. If any page exceeds ~700px of content, immediately redistribute it across an additional page (e.g., Page 5A / 5B) or trim decorative elements so that every page maintains a guaranteed **280px to 600px safety buffer above the footer**.
-- **Cover Page:** Must feature a full Deep Blue background (`#003366`), with the Blue Wisdom logo, "PREPARED FOR: [CLIENT NAME]" prominently displayed, and a modern info-card for session details. Include an official cover image from the asset directory.
+- **Cover Page:** Must feature a full Deep Blue background (`#003366`), with the Blue Wisdom logo, "PREPARED FOR: [CLIENT NAME]" prominently displayed, and a modern info-card for session details. Include a fresh contextual cover image based on approved references and use official logos.
 - **Section Headings:** All `<h2>` headings must be uppercase, use the `Montserrat` font, and include a relevant emoji/icon (e.g., `📊 EXECUTIVE SUMMARY`).
 - **Modern UI Components:**
   - Use highlight boxes (`border-left: 4px solid #003366; background: #f8f9fa`) to break down key client challenges.
@@ -189,10 +189,15 @@ The proposal MUST be generated inside a ````html ```` code block and must be hig
 ### 4. Shareable landing pages
 
 - Use the three proposal parts as anchored sections for a mobile-first site. Apply the A4 rules only to the print layout. Use a prominent official cover image, both organizations’ logos, and a short engagement snapshot.
-- Make the learning design tangible with a color-coded process illustration and a clearly labeled illustrative case tied to the client’s work. Include direct links to relevant, verified third-party videos when they help the client evaluate the programme. Use official Blue Wisdom photography and artwork. Create exact teaching diagrams in HTML/CSS when no suitable official diagram exists.
+- Make the learning design tangible with a color-coded process illustration and a clearly labeled illustrative case tied to the client’s work. Include direct links to relevant, verified third-party videos when they help the client evaluate the programme. Use official logos and approved portrait references for newly generated, contextual imagery. Create exact teaching diagrams in HTML/CSS when no suitable official diagram exists.
 - Use the hosted site’s existing deployment workflow and retain its URL and audience for revisions. Verify the live deployment, media, mobile layout and print flow. Keep source-inquiry personal contacts and internal budget out of public HTML.
 - Look up topics, commercial rates and assets through connected Blue Wisdom sources if a Windows path cannot be accessed. Treat missing rates or certifier requirements as pending and do not substitute unrelated prices, logos or claims.
 - Scope confirmation applies to a new engagement or a substantive scope change. A visual revision of an existing proposal preserves its established scope and pending decisions.
+
+- Put the client challenge and intended outcome up front, followed by a short engagement snapshot, anchored navigation, a practical case, and a clear decision and next step.
+- Include visually comparable packages with expandable details for scope, phases, assessment, follow-up, and commercial assumptions. Use accessible keyboard controls and keep essential information visible before interaction.
+- Use useful interactions such as a step-by-step learning journey, verified video previews with direct links, and navigation to methodology and contacts. Verify controls and links on the live page.
+- Include a prominent download for a concise, branded A4 proposal PDF with essential scope, packages, commercials, and next steps. Render and inspect the PDF and verify the live download. Keep figures, credentials, and terms consistent across both formats.
 
 ### 5. A4 document deployment
 - **Standardized Delivery:** Always save the generated HTML files locally in a dedicated folder along with an `index.html` landing page linking to the documents.
