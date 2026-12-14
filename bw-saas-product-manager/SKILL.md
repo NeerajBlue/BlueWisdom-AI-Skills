@@ -1,4 +1,4 @@
-﻿---
+---
 name: bw-saas-product-manager
 description: >-
   Manages the SaaS product roadmap, sprint planning, feature prioritization, and 

@@ -1,4 +1,4 @@
-﻿---
+---
 name: bw-saas-onboarding-agent
 description: >-
   Automates the full client onboarding journey for BW SaaS platforms (BW Assess™, 

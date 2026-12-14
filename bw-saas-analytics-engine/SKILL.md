@@ -1,4 +1,4 @@
-﻿---
+---
 name: bw-saas-analytics-engine
 description: >-
   Powers the BW Analytics™ SaaS platform. Ingests raw post-training data (CSV, Excel, 

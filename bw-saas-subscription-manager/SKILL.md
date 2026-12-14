@@ -1,4 +1,4 @@
-﻿---
+---
 name: bw-saas-subscription-manager
 description: >-
   Tracks and manages all Blue Wisdom SaaS subscriptions. Monitors MRR, churn, upgrade 

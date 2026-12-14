@@ -1,4 +1,4 @@
-﻿---
+---
 name: bw-saas-culture-engine
 description: >-
   Powers the BW Culture™ SaaS platform. Automates Culture-Vulture™ and Team Compass™ 

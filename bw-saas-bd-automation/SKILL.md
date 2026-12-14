@@ -1,4 +1,4 @@
-﻿---
+---
 name: bw-saas-bd-automation
 description: >-
   Extends Blue Wisdom LinkedIn lead generation to specifically identify SaaS-ready 

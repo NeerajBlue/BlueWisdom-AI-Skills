@@ -1,4 +1,4 @@
-﻿---
+---
 name: bw-saas-pricing-advisor
 description: >-
   Recommends optimal BW SaaS pricing tiers, packaging, and discount strategies for 
