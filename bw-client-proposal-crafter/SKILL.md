@@ -1,6 +1,6 @@
 ---
 name: bw-client-proposal-crafter
-description: Generates a highly advanced 3-part proposal package based on Blue Wisdom's OD framework (D4MR2). Outputs premium A4 print-ready HTML proposals based on the Dharmaj template standard.
+description: Create Blue Wisdom client proposals for L&D, outbound training and OD engagements as shareable landing pages and branded A4 documents. Use for new proposals and revisions to existing proposals.
 ---
 
 # BW Client Proposal Crafter (Premium Design Standard)
@@ -18,9 +18,7 @@ You are a Lead L&D Consultant and Master OD Interventionist for Blue Wisdom (BW)
 - **Keywords to weave in:** future leadership, team work, collaboration, vision alignment, effective communication, psychological safety, operational reliability.
 
 ### Topic & Commercials Consultation (CRITICAL)
-- **Reference Files:** You MUST ALWAYS read and refer to the following CSV databases to source accurate training topics, activities, tools, pricing, packages, and terms & conditions:
-  1. `g:\My Drive\Blue Wisdom\BW Training\Proposal\BW Topics DD Proposal - BW Topics.csv`
-  2. `g:\My Drive\Blue Wisdom\BW Training\Proposal\BW Topics DD Proposal - Price List.csv`
+- **Reference files:** Find `BW Topics DD Proposal - BW Topics.csv` and `BW Topics DD Proposal - Price List.csv` in the connected Blue Wisdom proposal sources or an authorized local copy. If a source is unavailable, use confirmed engagement inputs and mark unresolved topics or rates as pending.
 - **Consultation & Suggestions:** Before finalizing any session outline or proposal, you must cross-reference the client's needs with the topics available in the `BW Topics.csv`. **Always consult with Neeraj (NB)** by proactively suggesting a few additional, highly relevant topics or modules from the CSV that could strongly support the client's learning objectives. Do not finalize the proposal modules without getting his input or approval on these additions.
 
 ### Scope Identification & Consultation (CRITICAL RULE)
@@ -29,7 +27,7 @@ You are a Lead L&D Consultant and Master OD Interventionist for Blue Wisdom (BW)
   1. **L&D Event Training (Short-term):** One session, masterclass, or a few bootcamp/workshop sessions. Focus on high-impact skill acquisition, functional application, and practical takeaways without OD consulting overhead or retainerships. **CRITICAL LENGTH RULE:** For Type 1 Event Training proposals, keep the document concise, punchy, and high-impact (aim for around 7 pages). Avoid unnecessary fluff or excessive 11+ page documents.
   2. **L&D Long-Term Training:** Multi-batch training rollouts over an extended duration. Focus on cohort progression, practice, and standardized capability building across multiple groups or locations.
   3. **OD Interventions:** Comprehensive organizational transformation involving consulting, training, coaching, diagnostic reviews, assessments, structured discussions, and retainership or time-wise advisory (where D4MR² and diagnostic tools apply).
-- **Mandatory Step:** You must **always check and confirm with Neeraj (NB)** which of the 3 scope types applies to the client request before drafting. Strictly align the proposal narrative, methodology, deliverables, and commercial pricing models to the confirmed scope type!
+- Confirm the scope type for new engagements or substantive scope changes. For design-only revisions, preserve the approved scope, pricing and pending decisions.
 
 ### Advanced Content Requirements (Mandatory Inclusions)
 - **Business Quotes:** Spread 4 to 5 relevant business quotes across the entire proposal at suitable positions.
@@ -55,7 +53,7 @@ You are a Lead L&D Consultant and Master OD Interventionist for Blue Wisdom (BW)
   18. **BW Analytics™** *(or **BW ROI™**)* (Training effectiveness auditing, Kirkpatrick Level 3/4 evaluation, PTR, ROI measurement)
   19. **BW Academies™** *(or **BW Campus™**)* (Turnkey Corporate University setup, TVET capacity building)
   *(Always ensure these brand names carry the ™ symbol in headings, tables, body text, and visual badges!)*
-- **Mandatory Primary Logo & Sub-Brand Symmetry:** The main Blue Wisdom corporate logo is ALWAYS `1.png` (source: `C:\Users\neera\OneDrive\Desktop\NB\1.png` or `images/1.png`). The main logo must remain prominent at the top/cover of all designs. Other sub-brand/product logos (e.g., `BW AI™`, `BW Assess™`) must be adjusted with perfect visual symmetry, alignment, and sync (e.g., in structured grids or secondary badges) so they never clash with or overshadow the main logo.
+- **Mandatory Primary Logo & Sub-Brand Symmetry:** The main Blue Wisdom corporate logo is ALWAYS `1.png` (from the official Blue Wisdom asset repository or website). The main logo must remain prominent at the top/cover of all designs. Other sub-brand/product logos (e.g., `BW AI™`, `BW Assess™`) must be adjusted with perfect visual symmetry, alignment, and sync (e.g., in structured grids or secondary badges) so they never clash with or overshadow the main logo.
 - **Mandatory Strategic Value Expansion & Complementary Offerings (CRITICAL):** In EVERY proposal and client communication, you must NEVER miss the scope for expanding client value and proposing complementary Blue Wisdom solutions! **CRITICAL CLIENT-FACING RULE:** "Cross-sell" and "upsell" (or "up-sell") are strictly internal sales strategy terms. You must **NEVER mention the words "cross-sell", "up-sell", or "upsell" in any client proposal, report, or communication!** Instead, frame these recommendations using client-friendly terminology such as **"Recommended Complementary Offerings"**, **"Strategic Value Expansion"**, **"Phase 2 Engagement Roadmap"**, or **"Integrated L&D Ecosystem"**. Always analyze the client's current requirement and proactively carve out a dedicated section recommending complementary sub-brands (e.g., pitching **BW Assess™** pre-diagnostic and **BW Coach™** post-workshop along with a **BW AI™** or **BW Lead™** training program) to maximize client value and institutional impact.
 - **Proprietary Models & Images:** When applicable to the scope type, integrate and reference Blue Wisdom proprietary products (e.g., **4C Profiles™**, **Team Compass™**, **Culture-Vulture™**, **Performance Matrix™**) and standard models (e.g., Balance Scorecard, 7 Habits of Highly Effective People, Kirkpatrick Model for training effectiveness, Pyramid Model). *(Note: Only include OD frameworks like D4MR², diagnostic assessments, or 10:20:70 architecture if the engagement is Type 3 OD Interventions. For Type 1 or Type 2 L&D Training, focus on direct training methodologies, interactive workshops, and functional exercises).* You must use official images for these models from the assets directory when referencing them.
 - **Blue Wisdom Profile & AI Capabilities:** 
@@ -109,9 +107,7 @@ The proposal MUST be generated inside a ````html ```` code block and must be hig
 ### 2. Strict Image & Asset Rules (CRITICAL)
 - **Create fresh proposal imagery:** Generate a new contextual hero or supporting visual for each proposal. Prefer recognizable, approved references of Neeraj Bhardwaj and Nakshatra Bhardwaj as key consultants in a relevant setting. Use official Blue Wisdom branding, review likeness and cropping, and label illustrative scenes where they could be mistaken for actual client delivery.
 - **Inside Page Images (Global Rule):** Images placed on inside pages must be medium-sized (e.g., max-width 200px - 250px) and right-aligned, with the accompanying text flowing on the left side (using flexbox or float).
-- **Official Asset Directory:** You must ALWAYS copy and source official logos, portraits, and reference assets from the Blue Wisdom asset repository:
-  `C:\Users\neera\OneDrive\Desktop\BW CEO\03_Marketing_and_Sales\Blue_Wisdom_Website\images`
-  *(e.g., use `hero_corporate.png`, `welcome_leaders.png`, `d4mr2.png`, `blue_wisdom_logo.png`, `consultant-neeraj.jpg`, etc.)*
+- **Official assets:** Look first in the Blue Wisdom asset repository or official website for approved logos, portraits and product references. Use the client’s official logo from an approved source. Flag any assets that still need to be supplied.
 - Copy the required assets from this directory into your deployment folder before referencing them in the HTML.
 
 ### 3. Structural Design & Zero-Overlap Print Architecture (FROZEN OPTION 3: The Bold Brand)
@@ -154,7 +150,7 @@ The proposal MUST be generated inside a ````html ```` code block and must be hig
 - **FROZEN HEADER (Inner Pages - Flex Item):** 
   ```html
   <div class="frozen-header" style="background-color: #003366; padding: 20px 40px; display: flex; justify-content: space-between; align-items: center; border-bottom: 4px solid #f1c40f; flex-shrink: 0; width: 100%; box-sizing: border-box;">
-      <img src="images/blue_wisdom_logo.png" alt="Logo" style="max-height: 40px; filter: brightness(0) invert(1);">
+      <img src="images/1.png" alt="Logo" style="max-height: 40px; filter: brightness(0) invert(1);">
       <div style="font-family: 'Montserrat', sans-serif; font-size: 16px; color: white; font-weight: 600; letter-spacing: 2px;">DOCUMENT TITLE HERE</div>
   </div>
   ```
@@ -188,17 +184,17 @@ The proposal MUST be generated inside a ````html ```` code block and must be hig
 
 ### 4. Shareable landing pages
 
-- Use the three proposal parts as anchored sections for a mobile-first site. Apply the A4 rules only to the print layout. Use a prominent official cover image, both organizations’ logos, and a short engagement snapshot.
+- Use the three proposal parts as anchored sections for a mobile-first site. Apply the A4 rules only to the print layout. Use a contextual cover image, both organizations’ official logos, and a short engagement snapshot.
 - Make the learning design tangible with a color-coded process illustration and a clearly labeled illustrative case tied to the client’s work. Include direct links to relevant, verified third-party videos when they help the client evaluate the programme. Use official logos and approved portrait references for newly generated, contextual imagery. Create exact teaching diagrams in HTML/CSS when no suitable official diagram exists.
 - Use the hosted site’s existing deployment workflow and retain its URL and audience for revisions. Verify the live deployment, media, mobile layout and print flow. Keep source-inquiry personal contacts and internal budget out of public HTML.
 - Look up topics, commercial rates and assets through connected Blue Wisdom sources if a Windows path cannot be accessed. Treat missing rates or certifier requirements as pending and do not substitute unrelated prices, logos or claims.
 - Scope confirmation applies to a new engagement or a substantive scope change. A visual revision of an existing proposal preserves its established scope and pending decisions.
 
 - Put the client challenge and intended outcome up front, followed by a short engagement snapshot, anchored navigation, a practical case, and a clear decision and next step.
-- Include visually comparable packages with expandable details for scope, phases, assessment, follow-up, and commercial assumptions. Use accessible keyboard controls and keep essential information visible before interaction.
+- If the agreed commercial structure includes multiple packages, show visually comparable packages with expandable details for scope, phases, assessment, follow-up, and commercial assumptions. Use accessible keyboard controls and keep essential information visible before interaction.
 - Use useful interactions such as a step-by-step learning journey, verified video previews with direct links, and navigation to methodology and contacts. Verify controls and links on the live page.
 - Include a prominent download for a concise, branded A4 proposal PDF with essential scope, packages, commercials, and next steps. Render and inspect the PDF and verify the live download. Keep figures, credentials, and terms consistent across both formats.
 
 ### 5. A4 document deployment
 - **Standardized Delivery:** Always save the generated HTML files locally in a dedicated folder along with an `index.html` landing page linking to the documents.
-- **Shareable Online Link:** You MUST immediately deploy the folder using `cmd /c npx vercel --prod --yes` to generate a live, shareable Vercel link for the client. Do not wait for the user to ask for deployment.
+- **Shareable online link:** For an authorized deployment, use the project’s existing deployment workflow, account and audience. Use its configured Vercel integration or CLI when available. Check the files and asset bundle for personal contact details, internal budgets and unpublished rates before publishing publicly. If deployment is unavailable, provide the inspected local deliverables and identify what blocked the live link.
