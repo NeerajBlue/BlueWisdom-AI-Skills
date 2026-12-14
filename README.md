@@ -42,15 +42,15 @@ By maintaining these skills in a central repository, Blue Wisdom ensures consist
 
 ## 🛠️ How to Use These Skills
 
-### Using in Gemini (Local)
-These skills are automatically picked up if they are located in your `~/.gemini/config/skills/` directory. Simply ask the Gemini agent to use a specific skill (e.g., "Help me write an email using the `bw-communications` skill").
+### Using in Gemini CLI
+Copy or link the complete skill folder into `~/.gemini/skills/` for personal use or `.gemini/skills/` in a trusted workspace. Run `/skills list` in Gemini CLI to verify discovery. See [Managing Agent Skills](https://geminicli.com/docs/cli/using-agent-skills/).
 
 ### Using Across Other AI Platforms (ChatGPT, Claude, Grok, Qwen, Kimi, Copilot)
 To use a skill in another platform:
 1. Open the specific skill folder.
 2. Open the `SKILL.md` file.
 3. Copy the markdown content (ignoring the frontmatter at the top between the `---` dashes).
-4. Paste the content into the "System Instructions" or "Custom Instructions" section of the target AI platform.
+4. Paste the instructions into a supported configuration surface. Supply any referenced files and verify that the required tools and permissions are available.
    - **ChatGPT**: Paste into "Custom Instructions" or build a Custom GPT.
    - **Claude**: Create a "Project" and paste into the "Project Instructions".
    - **Qwen/Kimi/Grok**: Use it as the primary system prompt at the beginning of a conversation.
