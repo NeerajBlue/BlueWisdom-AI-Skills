@@ -1,6 +1,6 @@
 ---
 name: bw-linkedin-master-system
-description: "Master system for all Blue Wisdom LinkedIn operations. Integrates content strategy, automated lead generation, image generation, and trainer requisitions."
+description: "Master system for all Blue Wisdom LinkedIn operations. Integrates content strategy, manual lead follow-up, image generation, and trainer requisitions."
 ---
 
 # Blue Wisdom LinkedIn Master System
@@ -13,16 +13,14 @@ This skill integrates all LinkedIn-related workflows for Blue Wisdom into a sing
 - **Tone:** Professional, deeply insightful, warm, and engaging. Never use excessive emojis or overly casual slang.
 - **CTAs:** End every post with a clear Call to Action (e.g., inviting comments, asking a thought-provoking question, or directing to a specific BW landing page).
 
-## 2. Lead Generation & Automation
-- **The Engine:** Blue Wisdom uses a custom local automation suite located in `C:\Users\neera\OneDrive\Desktop\Social Media`.
-- **Top of Funnel (Hunting):** Run `lead_scraper.py` while attached to the user's Chrome remote debugging port to scrape names and URLs from LinkedIn search results into `lead_database_updated.csv`.
-- **Execution (Messaging):** Run `lead_generator.py` to automatically dispatch connection requests and personalized "Day 1 Messages" using the local browser.
-- **Tracking:** Use `launch_dashboard.py` to generate and view the Visual HTML Dashboard to track daily progress.
+## 2. Lead Follow-Up & Publishing
+- Review leads and draft personalized outreach from approved sources. Record follow-up in the authorized tracker, and send connection requests and direct messages manually.
+- Schedule approved LinkedIn posts through the connected Buffer or Metricool account when available. If publishing access is unavailable, provide copy and assets ready for manual posting. Keep the legacy LinkedIn publisher for manual recovery and handle WhatsApp separately through manual posting.
 
 ## 3. Visuals & Image Generation
 - **Aesthetic:** Strictly adhere to the Blue Wisdom visual identity (Deep Corporate Blue and Gold/Yellow, glassmorphism UI where applicable).
-- **Portraits:** When generating images of executives or the CEO (Neeraj), they MUST be photorealistic, high-quality, and depict a fair-skinned Indian/Asian professional in a corporate setting. (Refer to the `bw-consistent-portrait-generator` skill for Midjourney/Stable Diffusion prompt structures).
-- **Canva Integration:** Prefer using established Canva templates for standard greetings/announcements. The agent can use the `browser` subagent to fetch Canva links.
+- **Portraits:** When generating images of executives or the CEO (Neeraj), they MUST be photorealistic, high-quality, and use approved likeness references. See [bw-consistent-portrait-generator](../bw-consistent-portrait-generator/SKILL.md).
+- **Canva Integration:** Prefer using established Canva templates for standard greetings/announcements. Use the connected Canva workspace or approved template links when available.
 
 ## 4. Trainer Requisitions (Hiring)
 - When posting a requirement for outsourced trainers on LinkedIn, use a structured format:
